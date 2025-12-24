@@ -11,3 +11,43 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+*{
+  margin: 0%;
+  padding: 0%;
+  background-color: black;
+}
+.dots{
+  list-style: none;
+  width: 5%;
+  align-items: center;
+  height: 100%;
+  position: fixed;
+  left:0%;
+  top: 40px;
+}
+.main{
+  display: flex;
+  color: white;
+
+}
+.videos{
+  width: 100%;
+  height: 100vh;
+  margin-left: 80px;
+}
+.div-vid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
+  gap: 10px;
+}
+.vid-div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+.cus:hover{
+  cursor: pointer;
+
+}
+
